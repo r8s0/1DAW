@@ -1,0 +1,19 @@
+CODESNAP
+
+UTILIDAD:
+
+- Sirve para hacer capturas de pantalla estilizadas de tu código de Visual Studio Code sin salir del editor.
+
+COMO ESTILIZA LA CAPTURA:
+
+- Pulsar "Ctrl+" dentro de Visual Studio Code para personalizar la captura de pantalla.
+- Cambia el color del fondo de la captura de pantalla.
+- Muestra los números de las líneas.
+- Se puede elegir si guardar la captura de pantalla en tu ordenador o copiarla en el portapapeles.
+
+COMO INSTALARLA:
+
+- Abrir Visual Studio Code.
+- Entrar en el panel de extensiones de Visual Studio Code.
+- Buscar CodeSnap.
+- Hacer clic en el botón azul "Install".

@@ -1,0 +1,31 @@
+"PSEUDOCÓDIGO" PARA BUSCAR UN VALOR DENTRO DE UN ARRAY:
+
+1) Declarar el array
+2) Hacer un bucle for para recorrer el array
+3) Dentro del for meter un 
+	if (t[i] == "Número que se busca"){
+		System.out.println("El número " + numero + " está dentro del array.")
+	}
+4) Fuera del for:
+	if (!"Número que se busca"){
+		System.out.println("El número " + numero + " no está dentro del array.")
+	}
+5) Crear función para comprobar el elemento en el array.
+	static int[] comprobarValor (t) {
+		
+	}
+------------------------------------------------------------------------------------------------
+
+RESULTADO:
+
+int[] t = {Números que queremos que estén en el array, separados por comas}
+
+for(int i = 0; i < t.length; i++){
+	if (t[i] == "Número que se busca"){
+		System.out.println("El número " + numero + " está dentro del array.");
+	}
+}
+
+if (!"Número que se busca"){
+		System.out.println("El número " + numero + " no está dentro del array.");
+	}

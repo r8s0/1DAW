@@ -1,0 +1,32 @@
+LMSGI · 1.º DAW · Curso 2026/27
+UT3.1 Primeros pasos con CSS · Recursos de código
+
+CONTENIDO
+  01_inicio/biblioteca/      Proyecto de partida: index.html y novedades.html sin estilos.
+                             Durante el live coding y la práctica guiada creamos css/estilos.css y el <link>.
+  02_final/biblioteca/       Estado final tras el live coding (con css/estilos.css).
+  03_ejercicios/b_errores/   Microactividad B: errores.html + css/errores.css (4 errores a propósito).
+  03_ejercicios/reto_ficha/  Reto «Ficha de un libro»: ficha.html de partida.
+  04_soluciones_profesor/    Soluciones de la microactividad B y del reto. NO subir al Aula Virtual.
+
+CÓMO ABRIRLO
+  1. Descomprimir el ZIP en cualquier carpeta.
+  2. Abrir la carpeta del ejercicio en Visual Studio Code (Archivo > Abrir carpeta).
+  3. Abrir el .html en Chrome o Edge (doble clic o arrastrar a la ventana).
+  No necesita conexión a Internet ni ninguna extensión.
+
+RESULTADO ESPERADO
+  02_final/biblioteca/novedades.html: títulos en azul oscuro, lema en naranja y cursiva,
+  autores en negrita, libro destacado con fondo amarillo claro, libro agotado con fondo
+  gris y aviso con fondo amarillo; pie centrado.
+  03_ejercicios/b_errores: con la hoja errónea no se aplica ningún estilo propio (el h1 se ve
+  con el tamaño por defecto del navegador). Con la hoja corregida, el h1 pasa a 40px,
+  el aviso tiene fondo amarillo y el párrafo sale verde.
+
+ESTADO DE VERIFICACIÓN (14/12/2026, revisión R0.3)
+  - Todos los HTML y las hojas sin errores intencionados: validados con Nu Html Checker
+    (HTML) y con el validador de CSS del W3C, sin errores.
+  - Ejecutados en Chrome (modo sin interfaz) y revisado el resultado visual.
+  - errores.css: comprobado con el protocolo de DevTools de Chrome qué reglas y declaraciones
+    aparecen en el panel Estilos, y comprobado en el validador de CSS del W3C (5 mensajes).
+  - Pendiente: verificación por el profesor en el aula (estado NOK).

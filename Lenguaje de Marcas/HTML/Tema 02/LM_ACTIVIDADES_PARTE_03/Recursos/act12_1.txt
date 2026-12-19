@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Mi web</title>
+	<meta charset='utf-8'>
+</head>
+<body>
+
+
+<table>
+
+<tr>
+1	Talco	Se puede rayar fácilmente con la uña	
+</tr>
+<tr>
+2	Yeso	Se puede rayar con la uña con más dificultad
+</tr>
+<tr>	
+3	Calcita	Se puede rayar con una moneda de cobre
+</tr>	
+<tr>
+4	Fluorita	Se puede rayar con un cuchillo de acero	
+</tr>
+<tr>
+5	Apatito	Se puede rayar difícilmente con un cuchillo
+</tr>
+<tr>	
+6	Ortosa	Se puede rayar con una lija para el acero
+</tr>	
+<tr>
+7	Cuarzo	Raya el vidrio
+</tr>
+<tr>	
+8	Topacio	Rayado por herramientas de carburo de wolframio	
+</tr>
+<tr>
+9	Corindón	Rayado por herramientas de carburo de silicio	
+</tr>
+<tr>
+10	Diamante	El material más duro en esta escala (rayado por otro diamante).	
+</tr>
+	 
+   
+</table>
+
+ </body>
+</html>
+

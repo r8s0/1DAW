@@ -1,0 +1,13 @@
+/* Hoja corregida: los 4 errores resueltos */
+h1 {
+  color: darkblue;   /* error 1: faltaba el punto y coma */
+  font-size: 40px;   /* error 2: sobraba el espacio entre 40 y px */
+}
+
+.nota {              /* error 3: faltaba la llave de apertura */
+  background-color: yellow;
+}
+
+p {
+  color: green;      /* error 4: colour no existe; es color */
+}

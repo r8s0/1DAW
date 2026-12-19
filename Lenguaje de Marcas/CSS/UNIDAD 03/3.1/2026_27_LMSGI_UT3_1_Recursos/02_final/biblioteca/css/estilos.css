@@ -1,0 +1,53 @@
+/* =====================================================
+   Hoja de estilos de la web de la biblioteca
+   UT3.1 · Primeros pasos con CSS
+   ===================================================== */
+
+/* Selector de tipo: afecta a todos los elementos <body> */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #fdfdfd;
+}
+
+/* Agrupación: la misma regla para tres tipos de elemento */
+h1, h2, h3 {
+  color: rgb(30, 70, 120);
+}
+
+/* Selector de clase: el lema de la cabecera */
+.lema {
+  color: hsl(25, 85%, 37%);
+  font-style: italic;
+}
+
+/* Selector de clase: avisos importantes */
+.nota {
+  background-color: #fff3cd;
+}
+
+/* Selector de id: la sección del horario (es única en la página) */
+#horario {
+  background-color: rgba(30, 70, 120, 0.1);
+}
+
+/* Etiqueta con clase: solo los párrafos que tienen la clase autor */
+p.autor {
+  font-weight: bold;
+}
+
+/* Elemento con dos clases: libros que, además, están destacados */
+.libro.destacado {
+  background-color: lightyellow;
+}
+
+/* Elemento con dos clases: libros que, además, están agotados */
+.libro.agotado {
+  background-color: #eeeeee;
+}
+
+/* Selector de tipo: el pie de página */
+footer {
+  text-align: center;
+  font-size: 14px;
+}

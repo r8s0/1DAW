@@ -1,0 +1,38 @@
+/* Ficha de un libro · Solución propuesta (UT3.1) */
+
+/* 1. Fondo con nombre de color y texto en hexadecimal */
+body {
+  background-color: whitesmoke;
+  color: #222222;
+}
+
+/* 2. Título del libro en notación rgb() */
+h1 {
+  color: rgb(102, 51, 153);
+}
+
+/* 3. Género en hsl() y en negrita */
+.genero {
+  color: hsl(25, 85%, 36%);
+  font-weight: bold;
+}
+
+/* 4. Sinopsis con fondo semitransparente */
+#sinopsis {
+  background-color: rgba(102, 51, 153, 0.15);
+}
+
+/* 5. Solo los párrafos con clase dato, en cursiva */
+p.dato {
+  font-style: italic;
+}
+
+/* 6. Párrafo con las dos clases: dato y disponible */
+.dato.disponible {
+  color: green;
+}
+
+/* 7. Mismo tipo de letra para el título y el género (agrupación) */
+h1, .genero {
+  font-family: Georgia, "Times New Roman", serif;
+}

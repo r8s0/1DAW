@@ -1,0 +1,2 @@
+1) git pull                               -- actualiza el contenido de la carpeta según el repositorio de GitHub
+2) git clone (enlace repositorio github)  -- clona un repositorio de GitHub en tu carpeta seleccionada.

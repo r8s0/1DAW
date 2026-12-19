@@ -1,0 +1,13 @@
+/* Esta hoja tiene 4 errores */
+h1 {
+  color: darkblue;
+  font-size: 40px;
+}
+
+.nota {
+  background-color: yellow;
+}
+
+p {
+  color: green;
+}

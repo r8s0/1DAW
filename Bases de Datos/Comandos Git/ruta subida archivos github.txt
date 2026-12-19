@@ -1,0 +1,4 @@
+1) git status                                                                           -- Comprueba los cambios que se han hecho y sirve para ver si lo he hecho bien.
+2) git add (nombre de la carpeta/archivo) // git add . (añade todo lo de la carpeta)    -- Añade el archivo nuevo
+3) git commit -m "(título que le quieres poner al archivo)"                             -- Le asigna un nombre al archivo ("Consulta número...")
+4) git push                                                                             -- Sube el contenido a la nube
